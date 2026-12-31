@@ -120,6 +120,10 @@ Odsek 4 určuje spracovateľa – pedagóga, ktorý spolupracuje s vedúcim odde
 
 Príklad: Odsúdený podá cez ústav návrh na podmienečné prepustenie v pondelok. Ústav ho musí spolu s hodnotením odoslať súdu najneskôr do desiatich pracovných dní; odsúdený sa s hodnotením oboznámi a potvrdí to podpisom.
 
+**Pozitívne správanie a nepriaznivé odporúčanie.** V hodnotení z 12. júla 2019 riaditeľ ústavu ocenil aj pozitívne prejavy správania. Súčasne uviedol stredné riziko sociálneho zlyhania a menej priaznivú prognózu. Najvyšší súd pri posúdení odporúčania prihliadol aj na podklady z predchádzajúceho výkonu trestu v cudzine. Samostatne zohľadnil povahu činu a stupeň stráženia.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128715), ECLI:SK:NSSR:2019:7019200456.1.*
+
 ### § 65
 
 **Znenie predpisu:**
